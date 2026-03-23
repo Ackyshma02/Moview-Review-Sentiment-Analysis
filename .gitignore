@@ -1,0 +1,7 @@
+# Ignore model files
+model.pkl
+scaler.pkl
+
+# Dataset
+IMDB Dataset.csv
+*.csv
